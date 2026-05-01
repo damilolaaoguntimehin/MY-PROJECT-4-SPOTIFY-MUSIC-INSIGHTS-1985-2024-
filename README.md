@@ -8,7 +8,7 @@ Spotify streaming data tells a powerful story about how music trends evolve over
 
 In this project, I used Microsoft Excel to analyze Spotify streaming dataset from 1985 to 2024, with the aim of uncovering trends across genres, artists, countries, danceability, and release years.
 
-The primary objective of this dashboard is to:
+The primary objective of this analysis is to:
 
 Identify top‑performing genres and artists
 
@@ -48,7 +48,7 @@ I cleaned and standardized categorical labels (genre names, artist names, countr
 
 I ensured numeric fields (streams, danceability) were stored as numbers
 
-I derived the time-based segmentation using the release year, splitted the values into dependent(total streams(in billions),Bpm ,Danceability, Energy, Valence, Acousticness) and independent values(artist, artist country, primary genre, explicit and the datasetpart). This ensured the dashboard surfaces clear, decision‑ready insights rather than raw figures.
+I derived the time-based segmentation using the release year and categorized the values into dependent(total streams(in billions),Bpm ,Danceability, Energy, Valence, Acousticness) and independent values(artist, artist country, primary genre, explicit and the datasetpart). This ensured the dashboard surfaces clear, decision‑ready insights rather than raw figures.
 
 PRE-ANALYSIS (Early Patterns) 
 
@@ -61,7 +61,7 @@ Before deeper interpretation, the dataset suggested a strong concentration of to
  -  How has the composition of top hits changed by release year?
  
  - How concentrated are streams among top artists, countries, and genres?
- - 
+   
 IN ANALYSIS OBSERVATIONS(What the dashboard revealed)
 
 Total Streams:
@@ -70,8 +70,8 @@ The total Streams for the past 39 years is 252.46B
 
 Genre Performance: 
 
-- Pop / Dancehall leads with 4.9 billion average streams while Emo Rap was the least at 3.11 billion. This suggests that the songs with strong rhythm and energy tend to do better.
-- 
+- Pop / Dancehall leads with 4.9 billion average streams while Emo Rap was the least with 3.11 billion. This suggests that the songs with strong rhythm and energy tend to do better.
+  
 Country Contribution:
 
  - The USA dominates with the highest total streams at 56.84%(≈125.86 billion streams) while the lowest contribution was the USA / UK combined category at 2.96%.
@@ -81,7 +81,7 @@ This highlights a strong concentration of Spotify streaming activity within the 
 Danceability Insights:
 
 - The K‑Pop / Pop had the highest danceable genre with an average danceability score of 0.86 while the Pop/R&B and Soul/R&B are lowest at 0.78.
-- 
+  
 This suggests that the dance-focused genres have stronger beats.
 
 Streaming Trends Over Time:
@@ -99,16 +99,15 @@ This suggests that the artists with long careers and lots of songs get more tota
 Total Streams by Genre:
 
 - Overall streaming volume is led by Pop at 43.97B streams while Pop Rock is lowest at 12.8B streams.
-- 
+  
 This shows Pop is still the most successful genre globally.
 
 POST ANALYSIS INSIGHTS
 
-This analysis validates a key hypothesis:
-
-No one leads in every streaming category.
+This analysis validates a key hypothesis:- No one leads in every streaming category.
 
 The post analysis insights revealed that:
+
 - Global streaming is highly concentrated in top genres and regions
   
 - Pop dominates by total streams (volume leadership) while Pop/Dancehall leads by average streams (impact efficiency).
